@@ -83,8 +83,8 @@ const Contact = () => {
         {
             icon: HiMail,
             label: 'Email',
-            value: 'contact@hamzax.me',
-            href: 'mailto:contact@hamzax.me',
+            value: 'contact@muhammad-hamza.tech',
+            href: 'mailto:contact@muhammad-hamza.tech',
             color: 'text-red-500',
             bgColor: 'bg-red-500/10'
         },

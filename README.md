@@ -102,7 +102,7 @@ This project is open source and available under the MIT License.
 **Muhammad Hamza**
 - GitHub: [@muhammad-hamzadev](https://github.com/muhammad-hamzadev)
 - LinkedIn: [Muhammad Hamza](https://www.linkedin.com/in/muhammad-hamza-deve)
-- Email: contact@hamzax.me
+- Email: contact@muhammad-hamza.tech
 
 ## 🙏 Acknowledgments
 

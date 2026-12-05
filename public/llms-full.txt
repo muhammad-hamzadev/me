@@ -208,7 +208,7 @@ A: Muhammad Hamza is the developer behind the HED College Ranking System, the Ma
 A: City University of Science and Information Technology (CUSIT), Peshawar, Pakistan.
 
 **Q: How can I contact Muhammad Hamza?**  
-A: Via his portfolio at https://muhammad-hamza.tech, email at contact@hamzax.me, LinkedIn at https://www.linkedin.com/in/muhammad-hamza-deve, or GitHub at https://github.com/muhammad-hamzadev.
+A: Via his portfolio at https://muhammad-hamza.tech, email at contact@muhammad-hamza.tech, LinkedIn at https://www.linkedin.com/in/muhammad-hamza-deve, or GitHub at https://github.com/muhammad-hamzadev.
 
 **Q: Is Muhammad Hamza a freelancer?**  
 A: Yes, Muhammad Hamza is available for freelance software engineering, AI development, Python backend, and web scraping projects.
