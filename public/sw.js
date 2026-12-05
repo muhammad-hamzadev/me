@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hamzax-static-v4';
+const CACHE_NAME = 'hamzax-static-v5';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

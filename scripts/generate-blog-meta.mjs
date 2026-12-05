@@ -95,50 +95,50 @@ function generate() {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Homepage -->
   <url>
-    <loc>https://hamzax.me/</loc>
+    <loc>https://muhammad-hamza.tech/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- Portfolio Sections -->
   <url>
-    <loc>https://hamzax.me/home</loc>
+    <loc>https://muhammad-hamza.tech/home</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://hamzax.me/about</loc>
+    <loc>https://muhammad-hamza.tech/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://hamzax.me/skills</loc>
+    <loc>https://muhammad-hamza.tech/skills</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://hamzax.me/projects</loc>
+    <loc>https://muhammad-hamza.tech/projects</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://hamzax.me/faq</loc>
+    <loc>https://muhammad-hamza.tech/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hamzax.me/contact</loc>
+    <loc>https://muhammad-hamza.tech/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <!-- Blog List Page -->
   <url>
-    <loc>https://hamzax.me/blog</loc>
+    <loc>https://muhammad-hamza.tech/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Individual Blog Posts -->
 ${posts.map(post => `  <url>
-    <loc>https://hamzax.me/blog/${post.slug}</loc>
+    <loc>https://muhammad-hamza.tech/blog/${post.slug}</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>`).join('\n')}
@@ -153,26 +153,26 @@ ${posts.map(post => `  <url>
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <!-- Homepage -->
   <url>
-    <loc>https://hamzax.me/</loc>
+    <loc>https://muhammad-hamza.tech/</loc>
     <image:image>
-      <image:loc>https://hamzax.me/images/muhammadhamza.jpg</image:loc>
+      <image:loc>https://muhammad-hamza.tech/images/muhammadhamza.jpg</image:loc>
       <image:title>Muhammad Hamza — Software Engineer from Peshawar, Pakistan</image:title>
       <image:caption>Muhammad Hamza, Software Engineer, developer of the HED College Ranking System and Quizior, and Co-Founder at Solvia Codes.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://hamzax.me/favicon-512x512.png</image:loc>
+      <image:loc>https://muhammad-hamza.tech/favicon-512x512.png</image:loc>
       <image:title>Muhammad Hamza — Portfolio Logo</image:title>
     </image:image>
   </url>
   <!-- Blog Page -->
   <url>
-    <loc>https://hamzax.me/blog</loc>
+    <loc>https://muhammad-hamza.tech/blog</loc>
   </url>
   <!-- Blog Posts -->
 ${posts.map(post => `  <url>
-    <loc>https://hamzax.me/blog/${post.slug}</loc>
+    <loc>https://muhammad-hamza.tech/blog/${post.slug}</loc>
 ${post.coverImage ? `    <image:image>
-      <image:loc>https://hamzax.me${post.coverImage}</image:loc>
+      <image:loc>https://muhammad-hamza.tech${post.coverImage}</image:loc>
       <image:title>${post.title}</image:title>
       <image:caption>${post.excerpt}</image:caption>
     </image:image>` : ''}  </url>`).join('\n')}
@@ -186,18 +186,18 @@ ${post.coverImage ? `    <image:image>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Muhammad Hamza's Blog</title>
-  <link>https://hamzax.me/blog</link>
+  <link>https://muhammad-hamza.tech/blog</link>
   <description>Articles on software engineering, AI, and building products like the HED College Ranking System, AiVerse, and Quizior — written by Muhammad Hamza.</description>
   <language>en-us</language>
   <pubDate>${new Date().toUTCString()}</pubDate>
   <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
-  <atom:link href="https://hamzax.me/feed.xml" rel="self" type="application/rss+xml" />
+  <atom:link href="https://muhammad-hamza.tech/feed.xml" rel="self" type="application/rss+xml" />
 ${posts.map(post => `  <item>
     <title>${post.title}</title>
-    <link>https://hamzax.me/blog/${post.slug}</link>
+    <link>https://muhammad-hamza.tech/blog/${post.slug}</link>
     <description>${post.excerpt || 'Read the full post on Muhammad Hamza\'s website.'}</description>
     <pubDate>${new Date(post.date).toUTCString()}</pubDate>
-    <guid>https://hamzax.me/blog/${post.slug}</guid>
+    <guid>https://muhammad-hamza.tech/blog/${post.slug}</guid>
   </item>`).join('\n')}
 </channel>
 </rss>`;

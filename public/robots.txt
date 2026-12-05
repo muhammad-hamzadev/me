@@ -84,9 +84,9 @@ User-agent: Diffbot
 Allow: /
 
 # ===== Sitemap & LLM Context Files =====
-Sitemap: https://hamzax.me/sitemap.xml
-Sitemap: https://hamzax.me/image-sitemap.xml
+Sitemap: https://muhammad-hamza.tech/sitemap.xml
+Sitemap: https://muhammad-hamza.tech/image-sitemap.xml
 
 # LLM Context Files (standard llms.txt protocol)
-# https://hamzax.me/llms.txt
-# https://hamzax.me/llms-full.txt
+# https://muhammad-hamza.tech/llms.txt
+# https://muhammad-hamza.tech/llms-full.txt

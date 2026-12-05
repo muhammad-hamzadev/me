@@ -37,10 +37,10 @@ const BlogPost = ({ slug }) => {
                 "author": { 
                     "@type": "Person", 
                     "name": "Muhammad Hamza", 
-                    "url": "https://hamzax.me" 
+                    "url": "https://muhammad-hamza.tech" 
                 },
                 "datePublished": post.date,
-                "image": post.coverImage ? `https://hamzax.me${post.coverImage}` : "https://hamzax.me/images/muhammadhamza.jpg",
+                "image": post.coverImage ? `https://muhammad-hamza.tech${post.coverImage}` : "https://muhammad-hamza.tech/images/muhammadhamza.jpg",
                 "publisher": { 
                     "@type": "Person", 
                     "name": "Muhammad Hamza" 
@@ -213,7 +213,7 @@ const BlogPost = ({ slug }) => {
                             <a href="https://github.com/muhammad-hamzadev" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
                             <a href="https://x.com/i_hamza_06" target="_blank" rel="noopener noreferrer" className="hover:underline">X (Twitter)</a>
                             <a href="https://www.instagram.com/muhammadhamzadev" target="_blank" rel="noopener noreferrer" className="hover:underline">Instagram</a>
-                            <a href="https://hamzax.me" className="hover:underline">Portfolio</a>
+                            <a href="https://muhammad-hamza.tech" className="hover:underline">Portfolio</a>
                         </div>
                     </div>
                 </Motion.div>

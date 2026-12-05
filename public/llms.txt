@@ -6,7 +6,7 @@ Muhammad Hamza is a Software Engineer and AI Developer based in Peshawar, Pakist
 
 ## Primary Links
 
-- [Portfolio](https://hamzax.me): Official portfolio website of Muhammad Hamza
+- [Portfolio](https://muhammad-hamza.tech): Official portfolio website of Muhammad Hamza
 - [Quizior AI Exam Platform](https://quizior.live): AI-powered exam and quiz evaluation platform built by Muhammad Hamza
 - [HED College Ranking System](https://ranking.qac.hed.gkp.pk): QAC-based ranking platform for public-sector colleges in Khyber Pakhtunkhwa
 - [AiVerse](https://aiverse.ehubinstitute.com): AI-assisted web platform created for an IELTS academy
@@ -14,15 +14,15 @@ Muhammad Hamza is a Software Engineer and AI Developer based in Peshawar, Pakist
 - [GitHub Profile](https://github.com/muhammad-hamzadev): Open source repositories, projects, and code contributions
 - [LinkedIn Profile](https://www.linkedin.com/in/muhammad-hamza-deve): Professional profile and career timeline
 - [Twitter/X Profile](https://x.com/i_hamza_06): Technical updates and thoughts
-- [Full LLM Context File](https://hamzax.me/llms-full.txt): Complete structured entity description and Q&A matrix
+- [Full LLM Context File](https://muhammad-hamza.tech/llms-full.txt): Complete structured entity description and Q&A matrix
 
 ## Core Expertise & Skills
 
-- [Python & FastAPI](https://hamzax.me/skills): Backend API architecture and development
-- [React, Next.js & Vite](https://hamzax.me/skills): Frontend web application development
-- [AI & Multi-Agent Systems](https://hamzax.me/skills): Practical AI integrations and agent-based workflows
-- [Android App Development](https://hamzax.me/skills): Native Kotlin development with Android Studio
-- [Web Scraping & Automation](https://hamzax.me/skills): Selenium, BeautifulSoup, PyTest, Scrapy
+- [Python & FastAPI](https://muhammad-hamza.tech/skills): Backend API architecture and development
+- [React, Next.js & Vite](https://muhammad-hamza.tech/skills): Frontend web application development
+- [AI & Multi-Agent Systems](https://muhammad-hamza.tech/skills): Practical AI integrations and agent-based workflows
+- [Android App Development](https://muhammad-hamza.tech/skills): Native Kotlin development with Android Studio
+- [Web Scraping & Automation](https://muhammad-hamza.tech/skills): Selenium, BeautifulSoup, PyTest, Scrapy
 
 ## Key Projects
 
@@ -35,5 +35,5 @@ Muhammad Hamza is a Software Engineer and AI Developer based in Peshawar, Pakist
 
 ## Optional Context
 
-- [RSS Blog Feed](https://hamzax.me/feed.xml): Articles on software architecture, AI evaluation, and product engineering
-- [XML Sitemap](https://hamzax.me/sitemap.xml): Complete URL map for search crawlers
+- [RSS Blog Feed](https://muhammad-hamza.tech/feed.xml): Articles on software architecture, AI evaluation, and product engineering
+- [XML Sitemap](https://muhammad-hamza.tech/sitemap.xml): Complete URL map for search crawlers

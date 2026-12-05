@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Muhammad Hamza's Blog</title>
-  <link>https://hamzax.me/blog</link>
+  <link>https://muhammad-hamza.tech/blog</link>
   <description>Articles on software engineering, AI, and building products like the HED College Ranking System, AiVerse, and Quizior — written by Muhammad Hamza.</description>
   <language>en-us</language>
-  <pubDate>Sat, 10 Oct 2026 18:21:52 GMT</pubDate>
-  <lastBuildDate>Sat, 10 Oct 2026 18:21:52 GMT</lastBuildDate>
-  <atom:link href="https://hamzax.me/feed.xml" rel="self" type="application/rss+xml" />
+  <pubDate>Sat, 05 Dec 2026 17:03:32 GMT</pubDate>
+  <lastBuildDate>Sat, 05 Dec 2026 17:03:32 GMT</lastBuildDate>
+  <atom:link href="https://muhammad-hamza.tech/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Inside Quizior: How I Built a Free, Real-Time MCQ Quiz Platform</title>
-    <link>https://hamzax.me/blog/quizior-mcq-quiz-platform</link>
+    <link>https://muhammad-hamza.tech/blog/quizior-mcq-quiz-platform</link>
     <description>Muhammad Hamza breaks down how Quizior lets you generate up to 100 MCQs instantly, extract 350+ questions from Word/Excel files, and run live, leaderboard-driven quizzes for classrooms and competitions — completely free.</description>
     <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
-    <guid>https://hamzax.me/blog/quizior-mcq-quiz-platform</guid>
+    <guid>https://muhammad-hamza.tech/blog/quizior-mcq-quiz-platform</guid>
   </item>
 </channel>
 </rss>
